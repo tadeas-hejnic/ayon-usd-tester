@@ -220,6 +220,7 @@ __marimo__/
 # AYON USD tester local configuration and output
 config.json
 tests/out/
+performance-results*.json
 *.log
 
 .credentials.json
